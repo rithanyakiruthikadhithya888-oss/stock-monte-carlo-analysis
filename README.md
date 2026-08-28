@@ -1,5 +1,8 @@
 # Stock Market Analysis using Monte Carlo Simulation
 
+A Python project for analyzing stock prices and investment risk using Monte Carlo Simulation.
+# Stock Market Analysis using Monte Carlo Simulation
+
 ## 📌 Project Overview
 
 This project performs stock market analysis using Python, Monte Carlo Simulation, and MySQL.
